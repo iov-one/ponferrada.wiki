@@ -13,3 +13,19 @@
 
 * Receiver (extension): Setup listener via `chrome.runtime.onMessage.addListener()`
 * Sender (backround script): Call `chrome.runtime.sendMessage()`
+
+## Event based messaging
+
+### Content script -> Background script -> extension
+
+Step 1:
+
+* Receiver (content script): Setup listener via `window.addEventListener()`
+* Sender (website): Call `window.dispatchEvent()` ([dispatchEvent](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent))
+
+Step 2:
+
+* Receiver (extension): Setup listener via `chrome.runtime.onMessage.addListener()`
+* Sender (backround script): Call `chrome.runtime.sendMessage()`
+
+This solution requires explicit matching of request/response by ID since events don't have a back channel. IOV-Core's `JsonRpcClient` could be used to simplify that.
