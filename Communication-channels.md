@@ -22,6 +22,8 @@ Step 1:
 
 * Receiver (content script): Setup listener via `window.addEventListener()` ([addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener))
 * Sender (website): Call `window.dispatchEvent()` ([dispatchEvent](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent))
+* Format: [structured clone algorithm](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm)
+* Note: Don't use the messaging system via [Window​.post​Message()](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) and type "message" events to avoid any kind of cross-origin communication.
 
 Step 2:
 
