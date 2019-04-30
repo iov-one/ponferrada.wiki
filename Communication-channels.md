@@ -20,7 +20,7 @@
 
 Step 1:
 
-* Receiver (content script): Setup listener via `window.addEventListener()`
+* Receiver (content script): Setup listener via `window.addEventListener()` ([addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener))
 * Sender (website): Call `window.dispatchEvent()` ([dispatchEvent](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent))
 
 Step 2:
