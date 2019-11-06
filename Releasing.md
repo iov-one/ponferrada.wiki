@@ -1,6 +1,6 @@
 The applications are built and deployed using from Travis for every tag build.
 
-All 6 application (Extension, Wallet, Governance on both staging and production config) are released together in one step. Separate releases of some applications or configurations could potentially be realized with a more advanced CI setup.
+All 6 application (Extension, Wallet, Governance in both staging and production config) are released together in one step. Separate releases of some applications or configurations could potentially be realized with a more advanced CI setup.
 
 ## Prerequisites
 
