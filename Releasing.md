@@ -8,7 +8,7 @@ All 6 application (Extension, Wallet, Governance in both staging and production 
 
 ## Performing a release
 
-1. Choose a version number for the next release. There are no strict rules for that but as a rule of thumb you can say that minor versions are for new features and patch releases are for bugfixes.
+1. Choose a version number for the next release. There are no strict rules for that but as a rule of thumb you can say that minor versions are for new features and patch releases are for bugfixes. If you want to perform staging deployment only you should add `-` after version number with pre-release version, like `1.1.0-alpha.0`. In this case application will be deployed into staging environment only. In other case application will de deployed into staging and into production environments simultaneously.
 2. Update the [CHANGELOG.md](https://github.com/iov-one/ponferrada/blob/master/CHANGELOG.md) to ensure all changes are included in a block titled with the new version number. Commit the changes on `master` locally. They will be pused as part of the next steps.
 3. Run `yarn install` to ensures Lerna is installed and up-to-date
 4. Run `yarn lerna version`. This lets you select the new version and updates projects. This automatically pushes commits and tags.
