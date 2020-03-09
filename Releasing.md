@@ -5,7 +5,7 @@ All 6 application (Extension, Wallet, Governance in both staging and production 
 ## Prerequisites
 
 1. The person triggering the release needs direct push access to the master branch (See Github branch potention settings at https://github.com/iov-one/ponferrada/settings/branch_protection_rules/4371646, block "Restrict who can push to matching branches")
-2. All the PRs that constitute the feature that needs to be released are to be merged into a milestone branch, which are branches with the name `milestone/<feature-name>`.
+2. All the PRs that constitute the feature that needs to be released are to be merged into a milestone branch, which are branches with the name `milestone/<feature-name>`. This milestone branch should integrate the PRs from the tickets that are assigned to the corresponding GitHub milestone.
 
 ## Performing a release
 
