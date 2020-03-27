@@ -43,7 +43,4 @@ Our most common flow is this:
 2. Update the [CHANGELOG.md](https://github.com/iov-one/ponferrada/blob/master/CHANGELOG.md) to ensure all changes are included in a block titled with the new version number.
 3. Run `yarn install` to ensures Lerna is installed and up-to-date
 4. Run `yarn lerna version`. This lets you select the new version that you have chosen before and updates projects. This automatically pushes commits and tags.
-5. If there are no changes in the packages, which will happen for example when a 2-step release is performed:
-- Release extension
-- Release rest of the apps without changing code
-Lerna won't allow the change of versions and therefore its publication. For circumventing that check of changes the command needs to be `yarn lerna version --force-publish`.
+5. If there are no changes in the packages, which will happen for example when a 2-step release is performed (release extension, and then release rest of the apps without changing any code), Lerna won't allow the change of versions and therefore its publication. For circumventing that check of changes the command needs to be `yarn lerna version --force-publish`.
