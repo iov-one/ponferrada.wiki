@@ -24,18 +24,18 @@ When no letter is present, every app is deployed except the extension.
 The `alpha` part indicates that it should not be pushed to production if present.
 
 Tag examples:
-- `1.0.0-w`: deploys the wallet app to staging and production
-- `1.0.0-ge-alpha`: deploys the governance app and the extension to staging
-- `1.0.0-alpha`: deploys the wallet and governance apps to staging
+- `v1.0.0-w`: deploys the wallet app to staging and production
+- `v1.0.0-ge-alpha`: deploys the governance app and the extension to staging
+- `v1.0.0-alpha`: deploys the wallet and governance apps to staging
 
 Our most common flow is this:
-1. Push tag `1.0.0-e-alpha`.
+1. Push tag `v1.0.0-e-alpha`.
 2. Wait for Google's approval of the extension in staging.
-3. Push tag `1.0.0-alpha` so that the versions of the wallet and governance match the newly available staging extension.
+3. Push tag `v1.0.0-alpha` so that the versions of the wallet and governance match the newly available staging extension.
 4. Do all the necessary testing and bugfixing on staging.
-5. Push tag `1.0.0-e`.
+5. Push tag `v1.0.0-e`.
 6. Wait for Google's approval of the extension in production.
-7. Push tag `1.0.0` so that the versions of the wallet and governance match the newly available production extension.
+7. Push tag `v1.0.0` so that the versions of the wallet and governance match the newly available production extension.
 
 ## Performing a release
 
