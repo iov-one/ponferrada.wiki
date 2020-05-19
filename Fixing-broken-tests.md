@@ -9,7 +9,7 @@ The key to bugfixing these is narrowing the problem. The `describe` and `it` blo
 
 There are also `withChainsDescribe` blocks that only run when the environment variable `CHAINS_ENABLED` is set to 1: `export CHAINS_ENABLED=1`. The `.skip` and `.only` functions can also be used with this block.
 
-This lets you run only the tests that you want to fix, so you make enable one at a time and move to the next when you fix it.
+This lets you run only the tests that you want to fix, so you may enable one at a time and move to the next when you fix it.
 
 ## Narrowing with yarn commands
 You may also further narrow your testing scope by running `yarn test-dom` or `yarn test-e2e` instead of `yarn test`. What is more, you can do `yarn test-single <test-file>` in order to check a single file. This, combined with the `.skip` and `.only` functions, lets you pinpoint the issues more easily.
